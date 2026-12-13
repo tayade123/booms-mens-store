@@ -1,0 +1,8 @@
+// 1. Copy this file and rename the copy to config.js
+// 2. Paste your Supabase Project URL and Publishable Key below.
+// Never put a Supabase secret/service_role key in this file.
+window.BOOMS_CONFIG = {
+  SUPABASE_URL: "PASTE_YOUR_PROJECT_URL_HERE",
+  SUPABASE_PUBLISHABLE_KEY: "PASTE_YOUR_SB_PUBLISHABLE_KEY_HERE",
+  WHATSAPP_NUMBER: "91XXXXXXXXXX" // country code + number, digits only
+};

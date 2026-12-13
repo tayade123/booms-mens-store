@@ -1,0 +1,23 @@
+BOOMS MEN'S — LOGIN REDIRECT + STRUCTURED ADDRESS UPDATE
+
+CHANGES
+1. After successful Login, customer is redirected to index.html (Home Page).
+2. After successful account creation, if Supabase immediately creates a session, customer is redirected to Home Page.
+3. If email confirmation is enabled in Supabase, customer must confirm the email first, then log in; after login Home Page opens.
+4. Profile page now has separate fields:
+   - House / Flat No.
+   - Street
+   - Area
+   - City
+   - State
+   - PIN Code (exactly 6 digits)
+5. Mobile number remains 10 digits.
+6. The full formatted address is saved in profiles.address as well, so the checkout page can auto-fill the saved address.
+
+INSTALL
+1. Extract this ZIP.
+2. Copy all files inside BOOMS-MENS-STORE into your existing project folder.
+3. Replace files when prompted.
+4. Do NOT replace/delete your own config.js.
+5. Supabase SQL Editor > New Query: run the updated supabase-profile-privacy.sql once to add the address columns and update column permissions.
+6. Refresh website with Ctrl + F5.

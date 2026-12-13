@@ -1,0 +1,25 @@
+BOOMS MEN'S — ORDER ITEM DETAILS UPDATE
+
+WHAT THIS ADDS
+- Admin adds/edits a product colour in the Admin product form.
+- Every new order item stores a snapshot of product name, image URL, SKU, colour, size, quantity and unit price.
+- SKU is generated from the product ID (BMS-...).
+- Admin order cards show product photo + full item details.
+- Customer Profile > Order History shows the same product photo + item details.
+- Existing orders are not deleted. Old order items will show "Legacy order / unavailable" for fields that were not stored at order time.
+
+INSTALL STEPS
+1. Extract this ZIP.
+2. Copy all files inside BOOMS-MENS-STORE into your current project folder.
+3. Replace matching files when asked.
+4. Do NOT replace your existing config.js.
+5. Supabase > SQL Editor > New Query.
+6. Open order-item-details.sql from this ZIP, copy all its SQL and Run once.
+7. Refresh the website with Ctrl + F5.
+8. In Admin > Add/Edit Product, enter Product colour (e.g. Black) and save.
+9. Place a small test order. Check both Admin > All customer orders and Profile > Order History.
+
+IMPORTANT
+- This update assumes your existing public.products and public.order_items tables already exist as used by your current BOOMS MEN'S website.
+- It does not change your existing RLS policies or payment configuration.
+- Colour is a single product-level colour field, not a multi-colour variant selector. A separate colour-variant stock selector can be added later if required.

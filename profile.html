@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#fff"><title>My Profile | BOOMS MEN'S</title><link rel="stylesheet" href="style.css"><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script defer src="account.js"></script></head>
+<body class="profilepage">
+<header class="topbar"><a class="brand" href="index.html"><img src="assets/booms-mens-logo.png" alt="BOOMS MEN'S"><span>BOOMS <b>MEN'S</b><small>WEAR YOUR STYLE</small></span></a><nav><a href="index.html">Home</a><a href="index.html#shop">Shop</a><a href="about.html">About Us</a></nav><a class="cartbtn" href="index.html#shop">SHOP NOW</a></header>
+<main class="profilewrap"><div class="profiletitle"><p class="eyebrow">YOUR PRIVATE ACCOUNT</p><h1>My Profile</h1><p class="muted">Your personal information and order history are visible only after you sign in.</p></div>
+<section id="profileLogin" class="profilepanel hidden"><h2>Login required</h2><p class="muted">Please sign in to view your saved details and orders.</p><a class="goldbtn" href="login.html?next=profile.html">GO TO LOGIN</a></section>
+<section id="profileContent" class="hidden"><div class="profilegrid">
+<div class="profilepanel"><p class="eyebrow">PERSONAL DETAILS</p><h2>Delivery & Contact</h2><p id="profileEmail" class="muted"></p>
+<label>Full name<input id="profileName" autocomplete="name" placeholder="Your full name"></label>
+<label>Mobile number<input id="profilePhone" type="tel" inputmode="numeric" maxlength="10" pattern="[0-9]{10}" autocomplete="tel" placeholder="10-digit mobile number"></label>
+<p class="eyebrow address-eyebrow">DELIVERY ADDRESS</p>
+<label>House / Flat No.<input id="houseFlat" autocomplete="address-line1" placeholder="e.g. Flat 12, House 45"></label>
+<label>Street<input id="street" autocomplete="address-line2" placeholder="Street / Road name"></label>
+<label>Area<input id="area" placeholder="Area / Locality"></label>
+<div class="two"><label>City<input id="city" autocomplete="address-level2" placeholder="City"></label><label>State<input id="state" autocomplete="address-level1" placeholder="State"></label></div>
+<label>PIN Code<input id="pincode" type="text" inputmode="numeric" maxlength="6" pattern="[0-9]{6}" autocomplete="postal-code" placeholder="6-digit PIN code"></label>
+<button id="saveProfileBtn" class="goldbtn">SAVE CHANGES</button><p id="profileMessage" class="message" aria-live="polite"></p><button id="signOutBtn" class="outlinebtn">LOGOUT</button>
+</div>
+<div class="profilepanel"><p class="eyebrow">YOUR PURCHASES</p><h2>Order History</h2><p class="muted">Track your previous orders and current status.</p><div id="profileOrders"><p class="muted">Loading orders...</p></div></div>
+</div></section></main>
+<footer><span>© <span id="year"></span> BOOMS MEN'S</span><span><a href="about.html">ABOUT US</a> &nbsp; | &nbsp; WEAR YOUR STYLE</span></footer></body></html>

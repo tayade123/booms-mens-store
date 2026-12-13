@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <title>BOOMS MEN'S | Wear Your Style</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><img src="assets/main.png" alt="BOOMS MEN'S logo"><span>BOOMS <b>MEN'S</b><small>WEAR YOUR STYLE</small></span></a>
+  <nav><a href="#shop">Shop</a><a href="about.html">About Us</a><a href="login.html">Login</a><a href="profile.html">My Profile</a><button id="adminNav" class="linkbtn hidden">Admin</button></nav>
+  <button id="cartToggle" class="cartbtn">Cart <span id="cartCount">0</span></button>
+</header>
+<section class="hero">
+  <div><p class="eyebrow">MEN'S EVERYDAY ESSENTIALS</p><h1>Wear Your Style.<br><em>Own Your Look.</em></h1><p>Fresh styles. Premium comfort. Made for your everyday confidence.</p><a class="goldbtn" href="#shop">SHOP T-SHIRTS</a></div>
+  <img src="assets/booms-mens-logo.png" alt="BOOMS MEN'S brand artwork">
+</section>
+<main>
+  <section id="shop" class="section">
+    <div class="sectionhead"><div><p class="eyebrow">THE COLLECTION</p><h2>Shop T-Shirts</h2></div><input id="searchBox" placeholder="Search T-shirts..." aria-label="Search products"></div>
+    <div id="productGrid" class="productgrid"><p class="muted">Loading products...</p></div>
+  </section>
+  <section id="adminPanel" class="section hidden">
+    <p class="eyebrow">PRIVATE MANAGEMENT</p><h2>Admin Dashboard</h2>
+    <div class="adminlayout">
+      <div class="panel">
+        <h3 id="productFormTitle">Add a T-shirt</h3>
+        <input id="editProductId" type="hidden">
+        <label>Product name<input id="productName" placeholder="Classic Black T-shirt"></label>
+        <label>Description<textarea id="productDescription" rows="3" placeholder="Fabric, fit, details..."></textarea></label>
+        <label>Product colour<input id="productColor" placeholder="e.g. Black, Navy Blue, White"></label>
+        <div class="two"><label>Price (₹)<input id="productPrice" type="number" min="1" step="0.01"></label><label>Discounted price (₹)<input id="productDiscount" type="number" min="0" step="0.01" placeholder="Optional"></label></div>
+        <label>Product photos (select multiple)<input id="productPhotos" type="file" accept="image/*" multiple></label>
+        <p class="hint">Choose several photos together. JPG, PNG or WEBP recommended. Keep each photo reasonably small.</p>
+        <div class="stockgrid">
+          <label>Size S<input id="stockS" type="number" min="0" value="0"></label>
+          <label>Size M<input id="stockM" type="number" min="0" value="0"></label>
+          <label>Size L<input id="stockL" type="number" min="0" value="0"></label>
+          <label>Size XL<input id="stockXL" type="number" min="0" value="0"></label>
+          <label>Size XXL<input id="stockXXL" type="number" min="0" value="0"></label>
+        </div>
+        <div class="buttonrow"><button id="saveProductBtn" class="goldbtn">Save product</button><button id="resetProductBtn" class="outlinebtn">Clear</button></div>
+        <p id="adminMessage" class="message" aria-live="polite"></p>
+      </div>
+      <div class="panel"><h3>Manage products</h3><div id="adminProducts"></div></div>
+    </div>
+    <div class="panel orderspanel"><h3>All customer orders</h3><div id="allOrders"></div></div>
+  </section>
+</main>
+<footer><span>© <span id="year"></span> BOOMS MEN'S</span><span><a href="about.html">ABOUT US</a> &nbsp; | &nbsp; <a href="profile.html">MY PROFILE</a> &nbsp; | &nbsp; WEAR YOUR STYLE</span></footer>
+
+<div id="cartDrawer" class="drawer hidden">
+  <div class="drawerhead"><h2>Your Cart</h2><button id="closeCart" class="iconbtn" aria-label="Close cart">×</button></div>
+  <div id="cartItems"></div>
+  <div class="carttotal">Total: <strong id="cartTotal">₹0</strong></div>
+  <label>Delivery address<textarea id="deliveryAddress" rows="3" placeholder="House/flat, street, area, city, state, pincode"></textarea></label>
+  <div class="buttonrow"><button id="placeOrderBtn" class="goldbtn">Place order</button><button id="whatsappOrderBtn" class="outlinebtn">Order on WhatsApp</button></div>
+  <p class="hint">Online payment will be enabled after secure payment-gateway setup. For now, orders are recorded as payment pending.</p>
+  <p id="cartMessage" class="message"></p>
+</div>
+<div id="scrim" class="scrim hidden"></div>
+</body>
+</html>

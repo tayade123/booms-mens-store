@@ -1,0 +1,13 @@
+BOOMS MEN'S — PRIVATE PROFILE UPDATE
+
+1. Extract this ZIP.
+2. Copy files from BOOMS-MENS-STORE into your existing BOOMS-MENS-STORE folder and replace when asked.
+3. KEEP your existing config.js. This ZIP intentionally does not replace it.
+4. In Supabase Dashboard > SQL Editor > New Query, open supabase-profile-privacy.sql, copy all SQL, paste, and click Run.
+5. Open index.html with Live Server. Click My Profile.
+6. Login. Save your full name, 10-digit mobile number and full delivery address.
+7. Test with a second customer account: it must not see the first customer's profile or orders.
+
+Privacy behavior: customer profile reads/updates are restricted to that customer's auth UID. Customer order history is restricted to that customer's orders. Admin can read all orders and update their statuses. Customer profile details are not shown on the public shop. Admin sees delivery contact details only in the related order record.
+
+IMPORTANT: The SQL migration replaces existing RLS policies on public.profiles and public.orders to remove potentially broad policies. It assumes profiles has is_admin and orders has customer_id. It also resets order_items policies so only the matching customer or admin can read order lines; a customer can add items only to their own order. It does not alter storage policies. Test with a separate customer and admin account before publishing.

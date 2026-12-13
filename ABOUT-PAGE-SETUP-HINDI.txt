@@ -1,0 +1,11 @@
+BOOMS MEN'S — ABOUT PAGE UPDATE
+
+1. Extract this ZIP.
+2. Copy the files/folders inside BOOMS-MENS-STORE into your existing project folder.
+3. Choose Replace files if Windows asks.
+4. IMPORTANT: Keep your existing config.js. This ZIP does not contain config.js, so your Supabase settings remain safe.
+5. Open index.html with Live Server.
+6. Click "About Us" in the top navigation or footer. It opens about.html.
+7. To edit the About page text later, open about.html in VS Code.
+
+About page categories: T-Shirts, Men's Shirts, Lower Wear, Jeans & Pants.

@@ -1,0 +1,17 @@
+BOOMS MEN'S — MULTIPLE PRODUCT PHOTO GALLERY FIX
+
+This update fixes the customer-facing product gallery:
+- Every uploaded product photo is shown as a small selectable thumbnail.
+- Clicking a thumbnail changes the large product photo.
+- Previous/next arrows also switch between uploaded photos.
+- On mobile, the arrows remain visible.
+
+INSTALL:
+1. Extract this ZIP.
+2. Copy the files inside BOOMS-MENS-STORE into your existing BOOMS-MENS-STORE folder.
+3. Replace app.js and style.css when asked.
+4. Keep your existing config.js and all Supabase settings unchanged.
+5. Refresh the website with Ctrl + F5.
+
+IMPORTANT:
+This fix displays photos already stored in the product_images table for each product. If a product has only one photo, upload additional photos from Admin > Edit Product > product photos, then Save Product. The gallery will show the newly uploaded images after the product list reloads.

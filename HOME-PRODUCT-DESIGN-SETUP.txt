@@ -1,0 +1,15 @@
+BOOMS MEN'S — HOME PRODUCT DESIGN UPDATE
+
+1. Extract this ZIP.
+2. Copy the contents of the BOOMS-MENS-STORE folder into your existing BOOMS-MENS-STORE project folder.
+3. Replace the matching files when asked.
+4. Keep your existing config.js unchanged. This ZIP does not include config.js.
+5. Open index.html with Live Server.
+
+Changes:
+- Home page product cards now use the reference-inspired square photo layout, wishlist heart, category label, price, photo thumbnails (when multiple photos exist), size selector and compact add-to-cart icon.
+- The customer Order History section has been removed from the homepage.
+- Order History remains on the separate profile.html page.
+- Wishlist hearts save in that browser on that device.
+
+Note: Rating stars and true colour swatches are not shown because the current product database does not contain product rating or colour-variant fields. Multiple uploaded product photos appear as small photo thumbnails instead.
